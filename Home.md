@@ -25,7 +25,6 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [ ] Units table for automatically-sorted units (spike_templates)
   - [ ] insert whitening matrix into NWB file
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
-
   - [ ] validate NWB file
 - [ ] create final version of metadata documentation
 - [ ] add metadata documentation to wiki
