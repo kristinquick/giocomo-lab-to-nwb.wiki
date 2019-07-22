@@ -21,11 +21,11 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [x] lick information
   - [ ] Units table for manually-adjusted units (clusters)
     - [x] initial cluster information from .mat file
-    - [ ] go through updates on [change dims for Units waveform #1008]
+    - [ ] go through updates on [change dims for Units waveform #1008](https://github.com/NeurodataWithoutBorders/pynwb/pull/1008) 
   - [ ] Units table for automatically-sorted units (spike_templates)
   - [ ] insert whitening matrix into NWB file
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
-  (https://github.com/NeurodataWithoutBorders/pynwb/pull/1008) 
+
   - [ ] validate NWB file
 - [ ] create final version of metadata documentation
 - [ ] add metadata documentation to wiki
