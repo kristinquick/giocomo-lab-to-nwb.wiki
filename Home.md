@@ -13,14 +13,19 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [ ] create NWB file
   - [ ] create GUI for user to input general experiment metadata before running file conversion
   - [x] trial information
-  - [ ] virtual position data
-  - [ ] physical position data
+  - [x] virtual position data
+  - [x] physical position data
+  - [ ] electrode information
+    - [x] initial electrode information from .mat file
+    - [ ] update x and y coordinates with surgical implant location
   - [x] lick information
   - [ ] Units table for manually-adjusted units (clusters)
+    - [x] initial cluster information from .mat file
+    - [ ] go through updates on [change dims for Units waveform #1008]
   - [ ] Units table for automatically-sorted units (spike_templates)
-  - [ ] update x and y coordinates with surgical implant location
   - [ ] insert whitening matrix into NWB file
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
+  (https://github.com/NeurodataWithoutBorders/pynwb/pull/1008) 
   - [ ] validate NWB file
 - [ ] create final version of metadata documentation
 - [ ] add metadata documentation to wiki
