@@ -11,7 +11,7 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [x] create python project (giocomo-lab-to-nwb)
 - [x] load .mat file into python
 - [ ] create NWB file
-  - [ ] create GUI for user to input general experiment metadata before running file conversion
+  - [x] create GUI for user to input general experiment metadata before running file conversion
   - [x] trial information
   - [x] virtual position data
   - [x] physical position data
