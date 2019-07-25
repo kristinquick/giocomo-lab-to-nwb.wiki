@@ -54,4 +54,10 @@ Build a custom MATLAB interface that allows you to load NWB:N files directly int
   - [ ] write wrapper
   - [ ] validate wrapper
 
+## Part Three
+Create a PR for matnwb (here)[https://github.com/NeurodataWithoutBorders/matnwb/tree/master/%2Bcontrib] adding conversion tools for SpikeGLX.
+- [ ] Convert voltage series recordings
+- [ ] add test
+- [ ] add demo
+
 
